@@ -1,0 +1,168 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 0.5rem 1rem; 
+    zoom: 150%;
+    height: 10vh;
+}
+
+.logotipoIcone {
+    color: #0cbbda;
+    font-size: 1.5625rem; 
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipo {
+    display: flex;
+    align-items: center;
+}
+
+.cabecalhoInicio {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; 
+}
+
+.logotipoPais {
+    font-size: 0.625rem; 
+    opacity: 35%;
+}
+
+.search {
+    display: flex;
+}
+
+.searchInput {
+    outline: none;
+    height: 2rem;
+    width: 20rem;
+    border: 1px solid gray;
+    border-radius: 1rem 0 0 1rem;
+    padding: 0 1rem;
+}
+
+.searchButton {
+    width: 4rem;
+    height: 2rem;
+    border: 1px solid gray;
+    border-radius: 0 1rem 1rem 0;
+}
+
+.microfone {
+    height: 2rem;
+    width: 2rem;
+    border: 1px solid gray;
+    border-radius: 50%;
+    transition: all 0.1s ease-in-out;
+}
+
+.cabecalhoMeio {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem; 
+}
+
+.logotipo-video {
+    border-radius: 50%;
+    background-color: #0cbbda;
+    border: solid black 0.09375rem; 
+    width: 1.5625rem; 
+    height: 1.5625rem; 
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipo-usuario {
+    border-radius: 50%;
+    background-color: #0cbbda;
+    border: solid black 0.09375rem; 
+    width: 1.5625rem; 
+    height: 1.5625rem; 
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipo-icone {
+    border-radius: 50%;
+    background-color: #0cbbda;
+    border: solid black 0.09375rem; 
+    width: 1.5625rem; 
+    height: 1.5625rem; 
+    transition: all 0.1s ease-in-out;
+}
+
+.logotipoTexto {
+    font-weight: bold;
+    transition: all 0.1s ease-in-out;
+}
+
+.cabecalhoFim {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; 
+}
+
+
+.logotipoTexto:hover {
+    color: #0cbbda;
+    font-size: large;
+}
+
+.logotipo-video:hover {
+    background-color: black;
+    color: white;
+}
+.logotipo-icone:hover {
+    background-color: black;
+    color: white;
+}
+.logotipo-usuario:hover {
+    background-color: black;
+    color: white;
+}
+.logotipoIcone:hover {
+    color: black;
+}
+
+.microfone:hover {
+    color: #0cbbda;
+}
+
+/* Css Main */
+
+.principal {
+    background-color: mediumaquamarine;
+    height: 90vh;
+
+    display: flex;
+}
+
+.principal-sidebar {
+    background-color: black;
+    color: white;
+    width: 20vw;
+    overflow-y: auto;
+}
+
+.principal-video {
+    background-color: rgb(255, 17, 17);
+    color: white;
+    width: 65vw;
+}
+
+.principal-recomendados {
+    background-color: rgb(20, 41, 224);
+    color: white;
+    width: 25vw;
+}
+

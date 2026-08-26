@@ -1,61 +1,142 @@
 <!DOCTYPE html>
-<html lang="ptbr">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YouTube</title>
-    <link rel="stylesheet" href="style.css">
+    <title>YouTub 2</title>
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
+
+
 <body>
-    
-    <header class="cabecalho">
-        <div class="cabecalhoInicio">
-            
-            <i class="fa-solid fa-bars"></i>
-            
-            <div class="logotipo">
-            
-                <i class="fa-brands fa-youtube logotipoIcone"></i>
-            
-                <span class="logotipoTexto"> YouTube </span>
-                
-                <span class="logotipoPais"> BR </span>
+
+    <header>
+        <div class="cabecalho">
+            <div class="cabecalhoInicio">
+
+                <i class="fa-solid fa-bars iconeBarra"></i>
+                <div class="logotipo">
+                    <i class="fa-brands fa-youtube logotipoIcone"></i>
+                    <span class="logotipoTexto">GoodTube</span>
+                    <span class="logotipoPais">BR</span>
+                </div>
+            </div>
+
+            <div class="cabecalhoMeio">
+
+                <div class="search">
+                    <input type="text" name="search" class="searchInput">
+                    <button class="searchButton">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <button class="microfone">
+                        <i class="fa-solid fa-microphone"></i>
+                    </button>
+
+
+                </div>
+
 
             </div>
-        
-        </div>
- 
-        <div class="cabecalhoMeio">
-            <div class="pesquisa">
-            
-                <input type="text" name="pesquisa" id="pesquisaInput" class="pesquisaInput">
-                
-                <button class="pesquisaBotao">
-                    <i class="fa-solid fa-magnifying-glass"></i>
+
+            <div class="cabecalhoFim">
+
+                <button class="logotipo-video" title="criar">
+                    <i class="fa-solid fa-video"></i>
                 </button>
 
-                
-            
-            </div>
-            <button class="Microfone">
-                    <i class="fa-solid fa-microphone"></i>
-            </button>
-    </div>
+                <button class="logotipo-icone" title="notificacoes">
+                    <i class="fa-solid fa-bell"></i>
+                </button>
 
-        <div class="cabecalhoFim"> Fim </div>
+                <button class="logotipo-usuario" title="sua conta">
+                    <i class="fa fa-solid fa-user"></i>
+                </button>
+
+            </div>
+        </div>
     </header>
 
+    <main class="principal">
+       
+        <div class="principal-sidebar">
+            <div class="sidebar-inicio">
+                <a>
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+                </a>
+
+                <a>
+                <i class="fa-solid fa-clapperboard"></i>
+                <span>Short</span>
+                </a>
+
+                <a>
+                <i class="fa-solid fa-squase-rss"></i>
+                <span>Inscrições</span>
+                </a>
 
 
 
 
-    <script src="script.js">
+            </div>
+        </div>
+        
+        <div class="principal-video">
+            <div class="sidebar-meio">
+                <span class="sidebar-titulo">Você</span>
+
+                <a>
+                <i class="fa-solid fa-user"></i>
+                <span>Seu Canal</span>
+                </a>
+                
+                <a>
+                <i class="fa-solid fa-clock-turning-left"></i>
+                <span>Histórico</span>
+                </a>
+                
+                <a>
+                <i class="fa-solid fa-list"></i>
+                <span>Playlist</span>
+                </a>
+                
+                <a>
+                <i class="fa-solid fa-video"></i>
+                <span>Seus Vídeos</span>
+                </a>
+                
+                <a>
+                <i class="fa-solid fa-clock"></i>
+                <span>Assistir mais tarde</span>
+                </a>
+
+                <a>
+                <i class="fa-solid fa-thumbs-up"></i>
+                <span>Vídeos curtidos</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="principal-recomendados">
+            <div class="sidebar-fim">
+
+            </div>
+        </div>
+       
+    </main>
 
 
 
 
-    </script>
+
+
+
+
+    <script src="scrpits.js"></script>
 </body>
+
 </html>
